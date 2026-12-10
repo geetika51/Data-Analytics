@@ -1,7 +1,7 @@
-## Project : Smoking Health Analysis
-**Name :**  Geetika 
-**Tool Used:** Microsoft Power BI  
-**Project Type:** Data Analysis | Healthcare Reporting | Interactive Dashboard
+# Project : Smoking Health Analysis
+
+ **Tool Used:** Microsoft Power BI  
+ **Project Type:** Data Analysis | Healthcare Reporting | Interactive Dashboard
 ---
 
 ##  Project Overview
