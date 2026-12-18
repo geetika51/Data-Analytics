@@ -1,0 +1,7 @@
+Age,Gender,Device_Type,Traffic_Source,Membership_Type,Payment_Method,Session_Duration_Min,Pages_Viewed,Products_Viewed,Cart_Items,Cart_Value_INR,Discount_Percent,Previous_Orders,Days_Since_Last_Visit,Email_Open_Rate,Customer_Rating,Returns_Last_Year,Predicted_Purchase,Purchase_Probability,Purchase_Status
+49,Male,Tablet,Organic,Premium,Credit Card,7.0,2,1,1,5343.0,14.05,3,3.09,0.273,4.0,1,1,0.6020075119239585,Purchase
+24,Female,Mobile,Organic,Regular,Debit Card,5.4,5,3,1,3042.6,7.28,2,48.27,0.045,4.6,0,0,0.4495850742512504,No Purchase
+55,Female,Desktop,Social Media,Regular,UPI,11.72,10,5,0,3434.0,9.77,2,3.82,0.796,4.2,2,1,0.5661419672277911,Purchase
+33,Male,Tablet,Referral,New,UPI,15.3,7,6,3,2776.48,6.78,3,9.24,0.426,2.1,1,1,0.7860765182849015,Purchase
+17,Male,Desktop,Social Media,New,Credit Card,22.4,4,4,2,24432.0,16.37,5,4.46,0.347,1.0,0,1,0.9314742826488535,Purchase
+40,Male,Jewellery,Social Media,New,Debit Card,27.09,20,3,5,54322.0,4.94,6,17.82,0.618,4.6,1,1,0.998676163224481,Purchase
