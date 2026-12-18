@@ -102,7 +102,7 @@ The ShopSmart dashboard provides a visual overview of dataset distribution and m
 
 ### Dashboard Preview
 
-![ShopSmart Customer Purchase Prediction Dashboard](5.%20Ecommerce%20Purchase%20Prediction(Logistic%20Regression)/Screenshots/ecommerce_purchase_dashboard.png)
+![ShopSmart Customer Purchase Prediction Dashboard](/5.%20Ecommerce%20Purchase%20Prediction(Logistic%20Regression)/Screenshots/ecommerce_purchase_dashboard.png)
 
 ### Dashboard Components
 
